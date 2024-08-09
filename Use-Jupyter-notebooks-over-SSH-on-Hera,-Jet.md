@@ -33,7 +33,7 @@ jupyter notebook --no-browser --port=8800
 ```
 **NOTE**:  
 a) `8800` is the Jupyter Notebook server port and it is different from the `Local port` in steps 1 and 2.   
-b) Pick up a port number between 8800-8900. It looks like different users need to pick different port numbers.
+b) Pick up a port number between 8800-8900. 
 c) When this command completes successfully, it will output a URL address similar as follows which will be needed in step 5.
 ```
     Or copy and paste one of these URLs:
