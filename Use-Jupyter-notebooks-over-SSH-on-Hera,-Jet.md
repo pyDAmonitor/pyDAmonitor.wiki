@@ -48,6 +48,7 @@ ssh -N -f -p 12345 -L 8800:localhost:8800 First.Last@localhost
 ```
 **NOTE**: 
 a. replace `12345` with your actual local port, `8800` with your actual Jupyter Notebook server port, and `First.Last` with your actual user name.   
+b. When asked for a password, use your RDHPCS RSA token password.  
 b. When the command succeeds, it shows no output and gets back to the command line prompt.
 
 ### 5. Open a browser and enter the URL address from step 3.2.
