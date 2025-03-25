@@ -36,19 +36,19 @@ pyDAmonitor follows the [PEP 8 Python code style](https://peps.python.org/pep-00
 - Use self as the first argument in instance methods.
 
 # 7. Better Practices
-- Use `is` for `None`, `True`, `False` checks.
+- (1). Use `is` for `None`, `True`, `False` checks.
   - Use `if x is None` instead of `if x == None`
-- Use `with `statement for file handling
+- (2) Use `with `statement for file handling
 ```
 with open("file.txt") as f:
     content = f.read()
 ```
-- Use list comprehensions for readability
+- (3) Use list comprehensions for readability
 ```
 new_list = [expression for item in iterable if condition]
 squares = [x**2 for x in range(5)]
 numbers = [x if x % 2 == 0 else -x for x in range(5)]
 ```
 Advantages of List Comprehensions: 1) Concise and readable – Reduces multiple lines of code into one; 2) Faster execution – More efficient than traditional loops in many cases; 3). Easy to implement filtering and transformations in a single expression
-
+- (4) Wrap common or reusable code blocks into functions so that they can be re-used by others, and by both the batch scripts and the Jupyter Notebook.
 
