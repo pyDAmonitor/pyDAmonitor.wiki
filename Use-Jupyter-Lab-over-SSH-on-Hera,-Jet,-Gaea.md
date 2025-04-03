@@ -35,6 +35,8 @@ ush/install_bokeh_jupyter_kernel.sh
 
 #### 3.2 Start the server 
 ```
+cd pyDAmonitor
+source ush/load_bokeh.sh
 jupyter lab --no-browser --port=8800
 ```
 **NOTE**:  
