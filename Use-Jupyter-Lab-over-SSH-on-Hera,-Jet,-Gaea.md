@@ -71,7 +71,7 @@ b. When asked for a password, use your RDHPCS RSA token password.
 b. When the command succeeds, it shows no output and gets back to the command line prompt.
 
 #### 4.1 Extra step if you start the Jupyter server at a computing node
-In any terminal that logs into the Hera/Jet/Gaea front node:
+Run the following command from a Hera/Jet/Gaea front node:
 ```
 ssh -L 8800:localhost:8800 h5c06
 ```
