@@ -77,4 +77,6 @@ ssh -L 8800:localhost:8800 h5c06
 ```
 where `h5c06` is the hostname of the allocated computing node from step 2.1
 
-### 5. Open a browser and enter the URL address from step 3.2.
+### 5. Open a browser and enter the URL address from step 3.2.  
+
+NOTE: Computing nodes cannot access the internet.
