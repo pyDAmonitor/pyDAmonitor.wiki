@@ -22,9 +22,9 @@ To do this, one will need to request a computing node as follows:
 ```
 srun -A zrtrr -N 1 --qos debug -p hera -t 00:30:00 --pty bash -il
 ```
-Here, I used the debug queue for a quick demonstration.   
-When a computing node is assigned, you will be logged on automatically. Run `hostname` and write down the output.  
-In my example, the output is `h5c06`
+Here, I used the debug queue (limited to 30 minutes) for a quick demonstration. You can use other queues to establish longer sessions.   
+When a computing node is allocated, you will be logged on automatically. Run `hostname` and write down the output.  
+In my example, the output is `h5c06`. This will be used in step 4.1
 
 ### 3. Start a Jupyter lab server on Hera/Jet/Gaea  
 #### 3.1 load the Python environment 
