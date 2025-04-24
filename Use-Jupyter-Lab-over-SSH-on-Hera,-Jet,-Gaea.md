@@ -8,12 +8,23 @@ Remote port 30894 forwarded to local host.
 ...
 ```  
 Mark down your `Local port` number which will be needed in the following steps.    
+NOTE: this port is to connect to Hera/Jet/Gaea and different from the Jupyter port below
 
 ### 2. Login into Hera/Jet again through port forwarding 
 ```
 ssh -Y -L40894:localhost:40894 First.Last@gaea-rsa.boulder.rdhpcs.noaa.gov
 ```  
 replace `40894` with your actual local port and `First.Last` with your actual user name. 
+
+#### 2.1 Use Jupyter in a computing node instead of a front node
+The [RDHPCS wiki](https://docs.rdhpcs.noaa.gov/software/python/jupyter.html) suggests that users run a Jupyter server on a computing node.  
+To do this, one will need to request a computing node as follows:
+```
+srun -A zrtrr -N 1 --qos debug -p hera -t 00:30:00 --pty bash -il
+```
+Here, I used the debug queue for a quick demonstration.   
+When a computing node is assigned, you will be logged on automatically. Run `hostname` and write down the output.  
+In my example, the output is `h5c06`
 
 ### 3. Start a Jupyter lab server on Hera/Jet/Gaea  
 #### 3.1 load the Python environment 
@@ -41,7 +52,7 @@ jupyter lab --no-browser --port=8800
 ```
 **NOTE**:  
 a) `8800` is the Jupyter Notebook server port and differs from the above `Local port`.   
-b) Pick up a port number between **8800-8900**. If the given port number is not available, the system will use the next available number. Check the output for the final port number.
+b) Pick up a port number between **8800-8900**. If the given port number is not available, the system will use the next available number. Check the output for the final port number.  
 c) When this command is completed successfully, it will output a URL address similar to the one below, which will be needed in step 5.
 ```
     Or copy and paste one of these URLs:
@@ -58,5 +69,12 @@ ssh -N -f -p 40894 -L 8800:localhost:8800 First.Last@localhost
 a. replace `12345` with your actual local port, `8800` with your actual Jupyter Notebook server port, and `First.Last` with your actual user name.   
 b. When asked for a password, use your RDHPCS RSA token password.  
 b. When the command succeeds, it shows no output and gets back to the command line prompt.
+
+#### 4.1 Extra step if you start the Jupyter server at a computing node
+In any terminal that logs into the Hera/Jet/Gaea front node:
+```
+ssh -L 8800:localhost:8800 h5c06
+```
+where `h5c06` is the hostname of the allocated computing node
 
 ### 5. Open a browser and enter the URL address from step 3.2.
