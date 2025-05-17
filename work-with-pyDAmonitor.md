@@ -1,12 +1,23 @@
 ### 1. init.sh
-After closing the pyDAmonitor, one is expected to run `ush/init.sh` to do some housekeeping tasks (linking fix files, setting up a pre-commit, etc). This step is critical for using pyDAmonitor.
+After closing pyDAmonitor, one is expected to run `ush/init.sh` to perform some housekeeping tasks (e.g., linking fix files, setting up a pre-commit).  
+This step is critical for using pyDAmonitor correctly.
 
-### 2. load the `bokeh` environment
+### 2. Load the `bokeh` Python environment
 ```
 source ush/load_bokeh.sh
 ```
-
-### 3. Directories
+### 3. Clean up notebooks before doing git commits
+As we know, notebooks may contain figures, cell outputs, etc, which are temporary data and are not expected to be tracked by the repo.  
+One will need to run the following commands to clean up notebooks before doing git commits:
+```
+ush/clean_notebooks.py <file_name|dir_name>
+```
+### 4. Check and modify Python scripts to be compliant with the PEP8 code norms:
+```
+ush/linter_pythonmodify.sh <file_name|dir_name>
+ush/linter_pythoncheck.sh <file_name|dir_name>
+```
+### 5. Directories
 pyDAmonitor provides a unified package called `DAmonitor`.
 e.g.
 ```
@@ -18,16 +29,3 @@ Besides this unified package, pyDAmonitor provides regular standalone scripts/no
 If a Python script uses the `DAmonitor` package, it is expected to be put under `batch/`;  
 If a Jupyter notebook uses the `DAmonitor` package, it is expected to be put under `notebooks/`;  
 If it is a standalone script or notebook without using the `DAmonitor` package, it is expected to be put under `contrib/`;
-
-### 4. clean up notebooks before doing git commits
-As we know, notebooks may contain figures, cell outputs, etc, which are temporary data and are not expected to be tracked by the repo.  
-One will need to run the following commands to clean up notebooks before doing git commits:
-```
-ush/clean_notebooks.py <file_name|dir_name>
-```
-
-### 5. Check and modify Python scripts to be compliant with the PEP8 code norms:
-```
-ush/linter_pythonmodify.sh <file_name|dir_name>
-ush/linter_pythoncheck.sh <file_name|dir_name>
-```
