@@ -29,3 +29,6 @@ Besides this unified package, pyDAmonitor provides regular standalone scripts/no
 If a Python script uses the `DAmonitor` package, it is expected to be put under `batch/`;  
 If a Jupyter notebook uses the `DAmonitor` package, it is expected to be put under `notebooks/`;  
 If it is a standalone script or notebook without using the `DAmonitor` package, it is expected to be put under `contrib/`;
+
+### 6. Add plots or stats to [`Show and Tell`](https://github.com/NOAA-GSL/pyDAmonitor/discussions/categories/show-and-tell)
+It is great if one can add example plots/stats into the [`Show and Tell`](https://github.com/NOAA-GSL/pyDAmonitor/discussions/categories/show-and-tell) so that other users can check, discuss and reuse the codes
