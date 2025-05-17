@@ -1,7 +1,7 @@
 # pyDAmonitor
 
-[work-with-pyDAmonitor](work-with-pyDAmonitor)
+[**work-with-pyDAmonitor**](work-with-pyDAmonitor)
 
 [Use-Jupyter-Lab-over-SSH-on-Hera,-Jet,-Gaea](https://github.com/NOAA-GSL/pyDAmonitor/wiki/Use-Jupyter-Lab-over-SSH-on-Hera,-Jet,-Gaea)
 
-[**Python code norms**](pyDAmonitor-Code-Norms)
+[Python code norms](pyDAmonitor-Code-Norms)
