@@ -2,4 +2,4 @@
 
 [Use-Jupyter-Lab-over-SSH-on-Hera,-Jet,-Gaea](https://github.com/NOAA-GSL/pyDAmonitor/wiki/Use-Jupyter-Lab-over-SSH-on-Hera,-Jet,-Gaea)
 
-[**code norms**](https://github.com/NOAA-GSL/pyDAmonitor/wiki/pyDAmonitor-Code-Norms)
+[**Python code norms**](https://github.com/NOAA-GSL/pyDAmonitor/wiki/pyDAmonitor-Code-Norms)
