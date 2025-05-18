@@ -1,5 +1,5 @@
 ### 1. init.sh
-After cloning pyDAmonitor, one is expected to run `ush/init.sh` to perform some housekeeping tasks (e.g., linking fix files, setting up a pre-commit).  
+After cloning pyDAmonitor, one is expected to run `ush/init.sh` to perform some housekeeping tasks (e.g., linking fix files, setting up a pre-commit hook, etc).  
 This step is critical for using pyDAmonitor correctly.
 
 ### 2. Load the `bokeh` Python environment
@@ -12,7 +12,7 @@ One will need to run the following command to clean up notebooks before doing gi
 ```
 ush/clean_notebooks.py <file_name|dir_name>
 ```
-### 4. Check and modify Python scripts to be compliant with the PEP8 code norms:
+### 4. Check and modify Python scripts to be compliant with the PEP8 Python code norms:
 ```
 ush/linter_pythonmodify.sh <file_name|dir_name>
 ush/linter_pythoncheck.sh <file_name|dir_name>
