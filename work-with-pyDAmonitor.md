@@ -1,5 +1,5 @@
 ### 1. init.sh
-After closing pyDAmonitor, one is expected to run `ush/init.sh` to perform some housekeeping tasks (e.g., linking fix files, setting up a pre-commit).  
+After cloning pyDAmonitor, one is expected to run `ush/init.sh` to perform some housekeeping tasks (e.g., linking fix files, setting up a pre-commit).  
 This step is critical for using pyDAmonitor correctly.
 
 ### 2. Load the `bokeh` Python environment
