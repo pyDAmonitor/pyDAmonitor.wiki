@@ -8,7 +8,7 @@ source ush/load_bokeh.sh
 ```
 ### 3. Clean up notebooks before doing git commits
 As we know, notebooks may contain figures, cell outputs, etc, which are temporary data and are not expected to be tracked by the repo.  
-One will need to run the following commands to clean up notebooks before doing git commits:
+One will need to run the following command to clean up notebooks before doing git commits:
 ```
 ush/clean_notebooks.py <file_name|dir_name>
 ```
@@ -26,9 +26,9 @@ from DAmonitor.mpas import hslice_contour, vslice_contour
 ```
 Besides this unified package, pyDAmonitor provides regular standalone scripts/notebooks under `contrib/`  
 
-If a Python script uses the `DAmonitor` package, it is expected to be put under `batch/`;  
-If a Jupyter notebook uses the `DAmonitor` package, it is expected to be put under `notebooks/`;  
-If it is a standalone script or notebook without using the `DAmonitor` package, it is expected to be put under `contrib/`;
+If a Python script/notebook imports `DAmonitor`, then it is expected to be put under `batch/` or `notebooks/` respectively;  
+
+If a Python script/notebook does not import DAmonitor, then it is expected to be put under `contrib/`.
 
 ### 6. Add plots or stats to [`Show and Tell`](https://github.com/NOAA-GSL/pyDAmonitor/discussions/categories/show-and-tell)
-It is great if one can add example plots/stats into the [`Show and Tell`](https://github.com/NOAA-GSL/pyDAmonitor/discussions/categories/show-and-tell) so that other users can check, discuss and reuse the codes
+It is great if one can add example plots/stats into the [`Show and Tell`](https://github.com/NOAA-GSL/pyDAmonitor/discussions/categories/show-and-tell) forum (especially for standalone scripts which don't import DAmonitor) so that other users can check, discuss and reuse the codes
