@@ -1,5 +1,10 @@
+### 0. preamble
+On each RDHPCS platform (especially orion/hercules), one needs to run the following command at least once in a life time:    
+`ush/install_pyDAmonitor_jupyter_kernel.sh`.   
+It is fine if running it multiple times.
+
 ### 1. init.sh
-After cloning pyDAmonitor, one is expected to run `ush/init.sh` to perform some housekeeping tasks (e.g., linking fix files, setting up a pre-commit hook, defining the pyDAmonitor_ROOT environmental variable, etc).  
+Each time with a fresh clone of pyDAmonitor, one is expected to run `ush/init.sh` to perform some housekeeping tasks (e.g., linking fix files, setting up a pre-commit hook, defining the pyDAmonitor_ROOT environmental variable, etc).  
 This step is critical for using pyDAmonitor correctly.
 
 ### 2. Load the `pyDAmonitor` Python environment
