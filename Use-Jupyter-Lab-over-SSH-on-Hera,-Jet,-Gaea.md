@@ -47,7 +47,8 @@ ush/install_pyDAmonitor_jupyter_kernel.sh
 
 #### 3.2 Start the server 
 ```
-cd pyDAmonitor
+cd pyDAmonitor # Make sure you are in an appropriate directory before starting the Jupyter server
+               # In notebooks, we can use absolute path or make links under JupyterLab "Home" directory.
 source ush/load_pyDAmonitor.sh
 jupyter lab --no-browser --port=8820
 ```
