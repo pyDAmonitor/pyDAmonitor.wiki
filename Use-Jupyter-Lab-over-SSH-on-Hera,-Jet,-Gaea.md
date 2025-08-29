@@ -21,6 +21,7 @@ The [RDHPCS wiki](https://docs.rdhpcs.noaa.gov/software/python/jupyter.html) sug
 To do this, one will need to request a computing node as follows:
 ```
 srun -A zrtrr -N 1 --qos debug -p hera -t 00:30:00 --pty bash -il
+srun -A zrtrr -N 1 --qos debug -p u1-compete -t 00:30:00 --pty bash -il
 ```
 Here, I used the debug queue (limited to 30 minutes) for a quick demonstration. You can use other queues to establish longer sessions.   
 When a computing node is allocated, you will be logged on automatically. Run `hostname` and write down the output.  
