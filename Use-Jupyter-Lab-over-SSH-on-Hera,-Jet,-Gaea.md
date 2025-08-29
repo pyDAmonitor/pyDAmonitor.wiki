@@ -52,7 +52,7 @@ source ush/load_pyDAmonitor.sh
 jupyter lab --no-browser --port=8820
 ```
 **NOTE**:  
-a) `8800` is the Jupyter Notebook server port and differs from the above `Local port`.   
+a) `8820` is the Jupyter Notebook server port and differs from the above `Local port`.   
 b) Pick up a port number between **8820-8900**. If the given port number is not available, the system will use the next available number. Check the output for the final port number.  
 c) When this command is completed successfully, it will output a URL address similar to the one below, which will be needed in step 5.
 ```
@@ -64,17 +64,17 @@ c) When this command is completed successfully, it will output a URL address sim
 ### 4. Connect to the Jupyter Lab server from your local computer  
 Open another terminal, and run the following command:
 ```
-ssh -N -f -p 40894 -L 8800:localhost:8800 First.Last@localhost
+ssh -N -f -p 40894 -L 8820:localhost:8820 First.Last@localhost
 ```
 **NOTE**: 
-a. replace `12345` with your actual local port, `8800` with your actual Jupyter Notebook server port, and `First.Last` with your actual user name.   
+a. replace `12345` with your actual local port, `8820` with your actual Jupyter Notebook server port, and `First.Last` with your actual user name.   
 b. When asked for a password, use your RDHPCS RSA token password.  
 b. When the command succeeds, it shows no output and gets back to the command line prompt.
 
 #### 4.1 Extra step if you start the Jupyter server from a computing node
 Run the following command from a Ursa/Hera/Jet/Gaea front node:
 ```
-ssh -L 8800:localhost:8800 h5c06
+ssh -L 8820:localhost:8820 h5c06
 ```
 where `h5c06` is the hostname of the allocated computing node from step 2.1
 
