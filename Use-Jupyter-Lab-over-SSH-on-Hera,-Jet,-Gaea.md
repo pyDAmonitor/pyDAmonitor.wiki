@@ -28,7 +28,7 @@ In my example, the output is `h5c06`. This will be used in step 4.1
 
 ### 3. Start a Jupyter lab server on Hera/Jet/Gaea  
 #### 3.1 load the Python environment 
-The pyDAmonitor provides a bokeh Python environment:  
+The pyDAmonitor provides a Python environment:  
 If you haven't cloned pyDAmonitor yet, do it first:
 ```
 git clone https://github.com/NOAA-GSL/pyDAmonitor.git
@@ -36,23 +36,23 @@ git clone https://github.com/NOAA-GSL/pyDAmonitor.git
 then:
 ```
 cd pyDAmonitor
-source ush/load_bokeh.sh
+source ush/load_pyDAmonitor.sh
 ```
-If you haven't installed the bokeh Jupyter kernel yet, do it now:
+If you haven't installed the pyDAmonitor Jupyter kernel yet, do it now:
 ```
-ush/install_bokeh_jupyter_kernel.sh
+ush/install_pyDAmonitor_jupyter_kernel.sh
 ```
 *We only need to do this installation once in a lifetime on each HPC platform*
 
 #### 3.2 Start the server 
 ```
 cd pyDAmonitor
-source ush/load_bokeh.sh
-jupyter lab --no-browser --port=8800
+source ush/load_pyDAmonitor.sh
+jupyter lab --no-browser --port=8820
 ```
 **NOTE**:  
 a) `8800` is the Jupyter Notebook server port and differs from the above `Local port`.   
-b) Pick up a port number between **8800-8900**. If the given port number is not available, the system will use the next available number. Check the output for the final port number.  
+b) Pick up a port number between **8820-8900**. If the given port number is not available, the system will use the next available number. Check the output for the final port number.  
 c) When this command is completed successfully, it will output a URL address similar to the one below, which will be needed in step 5.
 ```
     Or copy and paste one of these URLs:
@@ -71,7 +71,7 @@ b. When asked for a password, use your RDHPCS RSA token password.
 b. When the command succeeds, it shows no output and gets back to the command line prompt.
 
 #### 4.1 Extra step if you start the Jupyter server from a computing node
-Run the following command from a Hera/Jet/Gaea front node:
+Run the following command from a Ursa/Hera/Jet/Gaea front node:
 ```
 ssh -L 8800:localhost:8800 h5c06
 ```
