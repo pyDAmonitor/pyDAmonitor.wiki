@@ -1,6 +1,6 @@
-### 1. Login into Hera/Jet to get your `Local port`  
+### 1. Login into Ursa/Hera/Jet/Gaea to get your `Local port`  
 *If you already know your `Local port`, you can skip this step  
-When you successfully log into Hera/Jet, you will see the following text:   
+When you successfully log into Ursa/Hera/Jet/Gaea, you will see the following text:   
 ```
 ...
 Local port 40894 forwarded to remote host.
@@ -8,9 +8,9 @@ Remote port 30894 forwarded to local host.
 ...
 ```  
 Mark down your `Local port` number which will be needed in the following steps.    
-NOTE: this port is to connect to Hera/Jet/Gaea and different from the Jupyter port below
+NOTE: this port is to connect to Ursa/Hera/Jet/Gaea and different from the Jupyter port below
 
-### 2. Login into Hera/Jet again through port forwarding 
+### 2. Login into Ursa/Hera/Jet/Gaea again through port forwarding 
 ```
 ssh -Y -L40894:localhost:40894 First.Last@gaea-rsa.boulder.rdhpcs.noaa.gov
 ```  
@@ -27,7 +27,7 @@ Here, I used the debug queue (limited to 30 minutes) for a quick demonstration. 
 When a computing node is allocated, you will be logged on automatically. Run `hostname` and write down the output.  
 In my example, the output is `h5c06`. This will be used in step 4.1
 
-### 3. Start a Jupyter lab server on Hera/Jet/Gaea  
+### 3. Start a Jupyter lab server on Ursa/Hera/Jet/Gaea  
 #### 3.1 load the Python environment 
 The pyDAmonitor provides a Python environment:  
 If you haven't cloned pyDAmonitor yet, do it first:
