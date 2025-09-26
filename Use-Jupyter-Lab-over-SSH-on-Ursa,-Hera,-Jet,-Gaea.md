@@ -12,7 +12,7 @@ NOTE: this port is to connect to Ursa/Hera/Jet/Gaea and different from the Jupyt
 
 ### 2. Login into Ursa/Hera/Jet/Gaea again through port forwarding 
 ```
-ssh -Y -L40894:localhost:40894 First.Last@gaea-rsa.boulder.rdhpcs.noaa.gov
+sshg3 -X -L40894:localhost:40894 First.Last@gaea-rsa.boulder.rdhpcs.noaa.gov
 ```  
 replace `40894` with your actual local port and `First.Last` with your actual user name. 
 
