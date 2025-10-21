@@ -50,7 +50,8 @@ Here is the latest pyDAmonitor book: https://pydamonitor.github.io/docs.
 
 #### 6.1 Showcase your notebooks:    
 step1: Develop a notebook (make sure it works without any issues).   
-It is always good to add `MarkDown` cells between code blocks to help organize a notebook. Use `#`, `##`, `###` accordingly.
+It is always good to add `MarkDown` cells between code blocks to help organize/describe a notebook. Use `#`, `##`, `###` accordingly.   
+**NOTE**: The first cell has to be a top level `# MarkDown` cell in order to add a notebook to the left sidebar area.
 
 step2: link the new notebooks to under `docs/notebooks/` as follows:
 ```
@@ -58,11 +59,11 @@ cd docs/notebooks
 ln -snf ../../notebooks/new_notebook.ipynb .
 ```
 
-step3: Add the new notebook into the BOOK (or documentation)   
+step3: Add the new notebooks into the BOOK  
 - modify `docs/_toc.yml` and `docs/intro.md` to include the new notebook
 
-step4: build the update book   
-`docs/build_book.sh`
+step4: build the updated BOOK   
+`docs/build_book.sh`    
 This process may take a few minutes depending the Python running speed on a RDHPCS.
 
 #### 6.2 Showcase your scripts   
