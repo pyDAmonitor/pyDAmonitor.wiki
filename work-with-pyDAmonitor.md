@@ -48,25 +48,31 @@ Raw notebooks can be rendered/built to a Jupyter Book to showcase the plots or o
 Here is the latest pyDAmonitor book: https://pydamonitor.github.io/docs.   
 
 #### 6.1 Showcase your notebooks:    
-step1: Develop a notebook (make sure it works without any issues).   
+##### step1: Develop a notebook (make sure it works without any issues).   
 It is always good to add `MarkDown` cells between code blocks to help organize/describe a notebook. Use `#`, `##`, `###` accordingly.   
 **NOTE**: The first cell has to be a top level `# MarkDown` cell in order to include its notebook to the left sidebar area.
 
-step2: link the new notebooks to under `docs/notebooks/` as follows:
+##### step2: link the new notebooks to under `docs/notebooks/` as follows:
 ```
 cd docs/notebooks
 ln -snf ../../notebooks/new_notebook.ipynb .
 ```
 
-step3: Add the new notebooks into the BOOK  
+##### step3: Add the new notebooks into the BOOK  
 - modify `docs/_toc.yml` and `docs/intro.md` to include the new notebook
 
-step4: build the updated BOOK   
+##### step4: set the `book` remote   
+The rendered book contains lots of figures and the github repo to host the book will be much larger in size.    
+So it is recommended to use a dedicated repo to host the book while keeping the pyDAmonitor codes in a separate repo.    
+We can create a bare repo without any content, such as `git@github.com/guoqing-NOAA/mybook`.     
+And then `git remote add book git@github.com/guoqing-NOAA/mybook`
+
+##### step5: build the updated BOOK   
 `docs/build_book.sh`    
 This process may take a few minutes depending the Python running speed on a RDHPCS.
 
 #### 6.2 Showcase your scripts   
-step 1: add a new notebook to include script contents and figures it generated  
+##### step 1: add a new notebook to include script contents and figures it generated  
 - Use `!ls --color -F ../` to list the contents of a directory   
 - Use `%run my_script.py` to run a script directly in a cell    
 - Use `%load my_script.py` to load a script into a cell
@@ -77,4 +83,4 @@ Image('../scripts/fig1.png')
 Image('../scripts/fig2.png')
 ...
 ```
-step 2: follow step 6.1 to build and update the book.
+##### step 2: follow step 6.1 to build and update the book.
