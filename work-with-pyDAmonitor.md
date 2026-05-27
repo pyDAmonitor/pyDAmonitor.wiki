@@ -11,8 +11,8 @@ This step is critical for using pyDAmonitor correctly.
 ```
 source ush/load_pyDAmonitor.sh
 ```
-The pyDAmonitor Python environment contains most popular Python packages. 
-Create an issue to request new Python packages to be installed.
+The pyDAmonitor Python environment contains most popular Python packages.  
+If new packages are needed, create an issue to request them to be installed.
 
 ### 3. Clean up notebooks before doing git commits
 As we know, notebooks may contain figures, cell outputs, etc, which are temporary data and are not expected to be tracked by the repo.  
@@ -27,9 +27,9 @@ If one forgets this step, the `pre-commit` hook will do automatic cleanup when r
 ush/linter_pythonmodify.sh <file_name|dir_name>
 ush/linter_pythoncheck.sh <file_name|dir_name>
 ```
-`linter_pythonmodify.sh` may solve most code norm issues, but not all of them.  
-So running `linter_pythoncheck.sh` after the above step to check whether all code norm issues have been addressed.
-NOTE: both scripts only check the files directly under the given directory, no recursive actions.
+`linter_pythonmodify.sh` modifies the files directly so as to meet the PEP8 style. But it cannot solve all the code norm issues.    
+So running `linter_pythoncheck.sh` after `linter_pythonmodify.sh` to check whether all code norm issues have been addressed.
+NOTE: If providing a `dir_name`, both scripts only check the files directly under the given directory, no recursive actions.
 
 ### 5. Directories
 pyDAmonitor provides a unified package called `DAmonitor`.
@@ -41,17 +41,16 @@ from DAmonitor.obs import obsSpace, fit_rate
 ```
 All notebooks are expected to be under the `notebooks/` directory;    
 All Python scripts are expected to be under the `scripts/` directory;    
-Subdirectories can be created, such as based on functionality group (`satellite/`) or user name (`Guoqing/`), etc.
-
+All other miscellaneous utilities are under the `ush/` directory, such as the `drive.sh` called by the wx-workflow.
 
 ### 6. Build notebooks to a Jupyter Book
-One can build a notebook to a Jupyter Book which can showcase the plots or outputs in a user-friend Github page.    
+Raw notebooks can be rendered/built to a Jupyter Book to showcase the plots or outputs in a user-friendly Github page.    
 Here is the latest pyDAmonitor book: https://pydamonitor.github.io/docs.   
 
 #### 6.1 Showcase your notebooks:    
 step1: Develop a notebook (make sure it works without any issues).   
 It is always good to add `MarkDown` cells between code blocks to help organize/describe a notebook. Use `#`, `##`, `###` accordingly.   
-**NOTE**: The first cell has to be a top level `# MarkDown` cell in order to add a notebook to the left sidebar area.
+**NOTE**: The first cell has to be a top level `# MarkDown` cell in order to include its notebook to the left sidebar area.
 
 step2: link the new notebooks to under `docs/notebooks/` as follows:
 ```
@@ -67,7 +66,7 @@ step4: build the updated BOOK
 This process may take a few minutes depending the Python running speed on a RDHPCS.
 
 #### 6.2 Showcase your scripts   
-step 1: add a new notebook to include script contents and the figure it generated  
+step 1: add a new notebook to include script contents and figures it generated  
 - Use `!ls --color -F ../` to list the contents of a directory   
 - Use `%run my_script.py` to run a script directly in a cell    
 - Use `%load my_script.py` to load a script into a cell
@@ -78,4 +77,4 @@ Image('../scripts/fig1.png')
 Image('../scripts/fig2.png')
 ...
 ```
-step 2: follow step 6.1 to build the update book.
+step 2: follow step 6.1 to build and update the book.
