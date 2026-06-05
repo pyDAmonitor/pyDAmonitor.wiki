@@ -12,7 +12,7 @@ NOTE: this port is to connect to Ursa/Hera/Gaea and different from the Jupyter p
 
 ### 2. Login into Ursa/Hera/Gaea again through port forwarding 
 ```
-ssh -Y -L40894:localhost:40894 First.Last@gaea-rsa.boulder.rdhpcs.noaa.gov
+ssh -Y -L40894:localhost:40894 First.Last@gaea-mfa.fairmont.rdhpcs.noaa.gov
 ```  
 replace `40894` with your actual local port and `First.Last` with your actual user name. 
 
