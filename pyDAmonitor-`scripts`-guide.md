@@ -1,6 +1,6 @@
-All non-notebook DA related Python codes will live under the `scripts/` directory.
+All non-notebook DA related Python codes will reside under the `scripts/` directory.
 
-The following guidelines are intended to maintain a consistent style across scripts that are executed by the workflow through drive.sh. Scripts that are not executed by the workflow have fewer restrictions, although they are still encouraged to follow these guidelines whenever practical.
+The following guidelines are intended to maintain a consistent style across all scripts that are executed by the workflow through `drive.sh`. Scripts that are not executed by the workflow have fewer restrictions, although they are still encouraged to follow these guidelines whenever practical.
 
 ### 1. Main entry point
 A script should wrap its main logic in a top-level function, which can either be called from the `if __name__ == '__main__'` block for direct command-line execution or imported and called from other Python code.
