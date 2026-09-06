@@ -1,9 +1,9 @@
-All non-notebook DA related Python codes will reside under the `scripts/` directory.
+All non-notebook DA related Python codes will reside under the `scripts/` directory (except the DAmonitor class which is under the `DAmonitor/` directory).
 
 The following guidelines are intended to maintain a consistent style across all scripts that are executed by the workflow through `drive.sh`. Scripts that are not executed by the workflow have fewer restrictions, although they are still encouraged to follow these guidelines whenever practical.
 
 ### 1. Main entry point
-A script should wrap its main logic in a top-level function, which can either be called from the `if __name__ == '__main__'` block for direct command-line execution or imported and called from other Python code.
+A script should wrap its major logic into a top-level function, which can either be called from the `if __name__ == '__main__'` block for direct command-line execution or imported and called from other Python code.
 
 ### 2. Shebang and executable permission
 A script should begin with the following shebang and be made executable:
@@ -58,6 +58,14 @@ using values retrieved from the environment, such as `MY_COM_BASE`, `RUN`, `PDY`
 pyDAmonitor provies a `DAmonitor` class. It falttens the IODA file nest group/variable struture and providing direct access to commonly used metadata and variables.    
 
 It also provides other useful functions. See [this page](https://pydamonitor.github.io/docs/notebooks/jedi_ioda.html#use-the-damonitor-class-to-process-ioda-files) for more details.
+
+### 7. Avoid Script-Specific Modules under `scripts/`
+Each Python script file under the `scripts/` directory are expected to be self-contained and not rely on extra modules (except the `DAmonitor` class). 
+
+Exceptions may be allowed case by case when appropriate, but developers are highly encouraged to add reusable functions into the `DAmonitor` class whenever practical, so that they can be easily and consistently reused by others.
+
+### 8. Combination and Revamp 
+As pyDAmonitor evolves, some scripts may need to be combined or revamped to reflect updated needs.
 
 
  
