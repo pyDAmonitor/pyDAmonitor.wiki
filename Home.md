@@ -2,7 +2,7 @@
 
 [**work-with-pyDAmonitor**](work-with-pyDAmonitor)
 
-[**pyDAmonitor Code Norms**](pyDAmonitor-Code-Norms)
+[**pyDAmonitor scripts guide**](pyDAmonitor-scripts-guide)
 
 [Use Jupyter Lab over SSH on Ursa, Hera, Gaea](https://github.com/pyDAmonitor/pyDAmonitor/wiki/Use-Jupyter-Lab-over-SSH-on-Ursa,-Hera,-Gaea)
 
